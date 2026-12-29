@@ -359,6 +359,101 @@
       "name": "Infopark (Kochi)",
       "ats": "infopark",
       "slug": "all"
+    },
+    {
+      "name": "Zscaler",
+      "ats": "greenhouse",
+      "slug": "zscaler"
+    },
+    {
+      "name": "Okta",
+      "ats": "greenhouse",
+      "slug": "okta"
+    },
+    {
+      "name": "Harness",
+      "ats": "greenhouse",
+      "slug": "harnessinc"
+    },
+    {
+      "name": "Databricks",
+      "ats": "greenhouse",
+      "slug": "databricks"
+    },
+    {
+      "name": "Twilio",
+      "ats": "greenhouse",
+      "slug": "twilio"
+    },
+    {
+      "name": "Netskope",
+      "ats": "greenhouse",
+      "slug": "netskope"
+    },
+    {
+      "name": "DigitalOcean",
+      "ats": "greenhouse",
+      "slug": "digitalocean98"
+    },
+    {
+      "name": "SingleStore",
+      "ats": "greenhouse",
+      "slug": "singlestore"
+    },
+    {
+      "name": "New Relic",
+      "ats": "greenhouse",
+      "slug": "newrelic"
+    },
+    {
+      "name": "Yugabyte",
+      "ats": "greenhouse",
+      "slug": "yugabyte"
+    },
+    {
+      "name": "Agoda",
+      "ats": "greenhouse",
+      "slug": "agoda"
+    },
+    {
+      "name": "Datadog",
+      "ats": "greenhouse",
+      "slug": "datadog"
+    },
+    {
+      "name": "Chainguard",
+      "ats": "greenhouse",
+      "slug": "chainguard"
+    },
+    {
+      "name": "PostHog",
+      "ats": "ashby",
+      "slug": "posthog"
+    },
+    {
+      "name": "Sardine",
+      "ats": "ashby",
+      "slug": "sardine"
+    },
+    {
+      "name": "Render",
+      "ats": "ashby",
+      "slug": "render"
+    },
+    {
+      "name": "Replit",
+      "ats": "ashby",
+      "slug": "replit"
+    },
+    {
+      "name": "WorkOS",
+      "ats": "ashby",
+      "slug": "workos"
+    },
+    {
+      "name": "AuthZed",
+      "ats": "ashby",
+      "slug": "authzed"
     }
   ],
   "prep_topics": [
